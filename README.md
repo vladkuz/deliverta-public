@@ -1,6 +1,6 @@
 # Deliverta: delivery notes and proof of delivery for Xero
 
-[Deliverta](https://deliverta.com/) creates delivery notes and packing slips from Xero quotes and invoices, captures the customer's signature on a phone, and attaches the signed PDF to the matching Xero invoice.
+[Deliverta](https://deliverta.com/) creates delivery notes, collection notes and packing slips from Xero quotes and invoices, captures the customer's signature on a phone, and attaches the signed PDF to the matching Xero invoice.
 
 [![Deliverta: delivery notes and proof of delivery for Xero](https://deliverta.com/assets/og.png)](https://deliverta.com/)
 
@@ -15,6 +15,7 @@
 ## Features
 
 - Delivery notes and packing slips, priced or unpriced
+- Collection notes for goods the customer picks up, with no delivery address
 - Documents from quotes and draft invoices, before the invoice is approved
 - Quantities that can differ from the invoice, which stays unchanged
 - Templates with your own text, custom fields and choice of columns
@@ -22,11 +23,12 @@
 - Batch printing as a single PDF (Standard and Business plans)
 - Proof of delivery with name, signature, time, location and an optional photo
 - Signing in the phone's browser, with no app or login for drivers
+- Signing at the counter: open the signing page from a collection note on your tablet and hand it to the customer; the note stays editable until it is signed
 - Status tracking for every delivery note, from created to signed and attached
 
 ## Who it is for
 
-Small businesses that deliver their own goods and keep their books in Xero: wholesalers, manufacturers, building and timber suppliers, seed and rural merchants, medical suppliers, breweries, and the bookkeepers who advise them.
+Small businesses that deliver their own goods, or hand them over at the counter, and keep their books in Xero: wholesalers, manufacturers, building and timber suppliers, seed and rural merchants, medical suppliers, breweries, and the bookkeepers who advise them.
 
 ## Guides
 
